@@ -278,13 +278,18 @@ img {
     margin: 0;
     padding: 1rem;
     list-style: none;
-    background: white;
+    background: #201a16;
     box-shadow: 0 4px 12px rgb(0 0 0 / 15%);
   }
 
   .nav-links.is-open {
     display: flex;
   }
+  .nav-links .btn {
+  padding: 10px 16px;
+  font-size: 14px;
+  white-space: nowrap;
+}
 }
 
 /* Home hero */
